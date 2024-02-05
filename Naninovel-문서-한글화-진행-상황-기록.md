@@ -49,7 +49,7 @@
 - [ ]  render pipeline
 - [ ]  state management
 
-# 확장
+# 가이드 - 확장
 
 - [ ]  fountain
 - [ ]  playmaker
